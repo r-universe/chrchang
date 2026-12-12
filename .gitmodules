@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "exactr"]
+	path = exactr
+	url = https://github.com/chrchang/stats
+	subdir = exactr
 [submodule "pgenlibr"]
 	path = pgenlibr
 	url = https://github.com/cran/pgenlibr
